@@ -79,7 +79,7 @@ _DASHBOARD_HTML = """<!DOCTYPE html>
 <body>
   <div class="header">
     <div>
-      <h1>⚡ Semantic Caching Layer — Live Demo</h1>
+      <h1>Semantic Caching Layer — Live Demo</h1>
       <div class="subtitle" id="meta">Loading runtime...</div>
     </div>
     <div style="display:flex; gap:8px; align-items:center;">
