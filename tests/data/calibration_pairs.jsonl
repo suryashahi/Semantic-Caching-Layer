@@ -1,0 +1,100 @@
+{"q1": "Steps to reset a forgotten password?", "q2": "How can I change my account password if I forgot it?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I cancel my subscription?", "q2": "Where can I end my recurring plan?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I enable two-factor authentication?", "q2": "Turn on 2FA for my account", "label": 1, "category": "paraphrase"}
+{"q1": "Where can I download my invoice?", "q2": "How do I get a PDF receipt for my billing?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I update my credit card?", "q2": "Change the payment card on file", "label": 1, "category": "paraphrase"}
+{"q1": "Can I invite teammates to my workspace?", "q2": "How do I add new team members to my org?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I generate a new API key?", "q2": "Where do I create an API access token?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I export my data as CSV?", "q2": "Download account records in CSV format", "label": 1, "category": "paraphrase"}
+{"q1": "What are your customer support hours?", "q2": "When is the support team available?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I delete my account permanently?", "q2": "Steps to close and remove my user profile forever", "label": 1, "category": "paraphrase"}
+{"q1": "Do you support single sign-on?", "q2": "Is SSO available for logging in?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I change my email address?", "q2": "Update the email linked to my login", "label": 1, "category": "paraphrase"}
+{"q1": "What is your refund policy?", "q2": "How do refunds work for your plans?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I upgrade from Starter to Pro?", "q2": "Move my workspace up to the Pro tier", "label": 1, "category": "paraphrase"}
+{"q1": "Why did my payment fail?", "q2": "My card charge was declined—what happened?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I reset my MFA recovery codes?", "q2": "Regenerate backup codes for two-factor login", "label": 1, "category": "paraphrase"}
+{"q1": "Where do I configure webhooks?", "q2": "How can I set up webhook endpoints?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I check API rate limits?", "q2": "What is the request throttling quota for my key?", "label": 1, "category": "paraphrase"}
+{"q1": "Can I pause my subscription temporarily?", "q2": "Is there a way to freeze my billing for a while?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I turn on email notifications?", "q2": "Enable alert emails in my preferences", "label": 1, "category": "paraphrase"}
+{"q1": "How do I connect Slack integration?", "q2": "Link my workspace with Slack", "label": 1, "category": "paraphrase"}
+{"q1": "Where can I view audit logs?", "q2": "How do I inspect admin activity history?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I rotate an expired API secret?", "q2": "Replace an old API key with a fresh one", "label": 1, "category": "paraphrase"}
+{"q1": "Do you offer a student discount?", "q2": "Is there reduced pricing for university students?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I change the workspace timezone?", "q2": "Update the default time zone for reports", "label": 1, "category": "paraphrase"}
+{"q1": "How do I transfer workspace ownership?", "q2": "Make another admin the owner of this account", "label": 1, "category": "paraphrase"}
+{"q1": "Where do I manage billing contacts?", "q2": "Add another email to receive invoice copies", "label": 1, "category": "paraphrase"}
+{"q1": "How do I enable dark mode?", "q2": "Switch the dashboard theme to dark", "label": 1, "category": "paraphrase"}
+{"q1": "What happens when my free trial ends?", "q2": "Will I be charged automatically after the trial?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I revoke a teammate's access?", "q2": "Remove an existing user from my workspace", "label": 1, "category": "paraphrase"}
+{"q1": "How do I rename my project?", "q2": "Change the display title of a project", "label": 1, "category": "paraphrase"}
+{"q1": "Where can I find the Python SDK docs?", "q2": "Link to documentation for the Python client library", "label": 1, "category": "paraphrase"}
+{"q1": "How do I whitelist an IP address?", "q2": "Allowlist a static IP for API requests", "label": 1, "category": "paraphrase"}
+{"q1": "How do I restore a deleted item?", "q2": "Recover something I accidentally deleted from trash", "label": 1, "category": "paraphrase"}
+{"q1": "Can I pay by bank transfer?", "q2": "Do you accept wire or ACH payments?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I increase my storage quota?", "q2": "Get more disk space for my workspace", "label": 1, "category": "paraphrase"}
+{"q1": "Where do I upload a company logo?", "q2": "Set custom branding logo in settings", "label": 1, "category": "paraphrase"}
+{"q1": "How do I contact the sales team?", "q2": "Reach out to sales for an enterprise quote", "label": 1, "category": "paraphrase"}
+{"q1": "How do I duplicate a dashboard?", "q2": "Clone an existing analytics dashboard", "label": 1, "category": "paraphrase"}
+{"q1": "Can I schedule automatic weekly reports?", "q2": "Set up recurring email summaries every week", "label": 1, "category": "paraphrase"}
+{"q1": "How do I log out of all devices?", "q2": "Sign out of every active browser session", "label": 1, "category": "paraphrase"}
+{"q1": "Where do I set user role permissions?", "q2": "Configure RBAC roles for my organization", "label": 1, "category": "paraphrase"}
+{"q1": "How do I import data from JSON?", "q2": "Upload a JSON file to load records", "label": 1, "category": "paraphrase"}
+{"q1": "How do I report a security vulnerability?", "q2": "Submit a responsible disclosure bug report", "label": 1, "category": "paraphrase"}
+{"q1": "How do I filter logs by severity?", "q2": "Show only error-level entries in the log viewer", "label": 1, "category": "paraphrase"}
+{"q1": "Where can I check system uptime status?", "q2": "Is there a status page for service outages?", "label": 1, "category": "paraphrase"}
+{"q1": "How do I change the billing currency?", "q2": "Switch invoices from USD to another currency", "label": 1, "category": "paraphrase"}
+{"q1": "How do I archive an old project?", "q2": "Move an inactive project into the archive", "label": 1, "category": "paraphrase"}
+{"q1": "How do I opt out of marketing emails?", "q2": "Stop receiving promotional newsletters", "label": 1, "category": "paraphrase"}
+{"q1": "How do I turn on SAML authentication?", "q2": "Configure SAML SSO for enterprise login", "label": 1, "category": "paraphrase"}
+{"q1": "What is the refund window for Pro plans in 2025?", "q2": "What is the refund window for Pro plans in 2026?", "label": 0, "category": "entity_year"}
+{"q1": "How much does the $49 monthly plan include?", "q2": "How much does the $99 monthly plan include?", "label": 0, "category": "entity_price"}
+{"q1": "What is the rate limit on API v1?", "q2": "What is the rate limit on API v2?", "label": 0, "category": "entity_version"}
+{"q1": "Explain the tax policy for 10% VAT orders.", "q2": "Explain the tax policy for 20% VAT orders.", "label": 0, "category": "entity_percent"}
+{"q1": "Show me the SLA for 99.9% uptime.", "q2": "Show me the SLA for 99.99% uptime.", "label": 0, "category": "entity_decimal"}
+{"q1": "How many seats are in a 5-user team?", "q2": "How many seats are in a 50-user team?", "label": 0, "category": "entity_number"}
+{"q1": "What changed in release v2.1.0?", "q2": "What changed in release v2.2.0?", "label": 0, "category": "entity_version"}
+{"q1": "Is invoice #1042 paid?", "q2": "Is invoice #1048 paid?", "label": 0, "category": "entity_number"}
+{"q1": "What happened on 2025-03-01?", "q2": "What happened on 2026-03-01?", "label": 0, "category": "entity_date"}
+{"q1": "Does the 30-day guarantee cover renewals?", "q2": "Does the 14-day guarantee cover renewals?", "label": 0, "category": "entity_number"}
+{"q1": "How do I calculate cost for 1000 requests?", "q2": "How do I calculate cost for 10000 requests?", "label": 0, "category": "entity_number"}
+{"q1": "What is the timeout for port 8080?", "q2": "What is the timeout for port 5432?", "label": 0, "category": "entity_number"}
+{"q1": "Check the retention period for 7 days.", "q2": "Check the retention period for 90 days.", "label": 0, "category": "entity_number"}
+{"q1": "What is the pricing cap for $500 spend?", "q2": "What is the pricing cap for $5000 spend?", "label": 0, "category": "entity_price"}
+{"q1": "Summary of Q1 2024 earnings", "q2": "Summary of Q1 2025 earnings", "label": 0, "category": "entity_year"}
+{"q1": "How do I enable two-factor authentication?", "q2": "How do I disable two-factor authentication?", "label": 0, "category": "antonym"}
+{"q1": "How do I upgrade my subscription?", "q2": "How do I downgrade my subscription?", "label": 0, "category": "antonym"}
+{"q1": "How do I include archived projects in search?", "q2": "How do I exclude archived projects in search?", "label": 0, "category": "antonym"}
+{"q1": "How do I allow external webhook calls?", "q2": "How do I deny external webhook calls?", "label": 0, "category": "antonym"}
+{"q1": "How do I add a user to billing admins?", "q2": "How do I remove a user from billing admins?", "label": 0, "category": "antonym"}
+{"q1": "How do I grant API write access?", "q2": "How do I revoke API write access?", "label": 0, "category": "antonym"}
+{"q1": "How do I encrypt exported backups?", "q2": "How do I decrypt exported backups?", "label": 0, "category": "antonym"}
+{"q1": "How do I subscribe to weekly release notes?", "q2": "How do I unsubscribe from weekly release notes?", "label": 0, "category": "antonym"}
+{"q1": "How do I switch to monthly billing?", "q2": "How do I switch to annual billing?", "label": 0, "category": "antonym"}
+{"q1": "Show me minimum password length rules.", "q2": "Show me maximum password length rules.", "label": 0, "category": "antonym"}
+{"q1": "What happens before the billing cycle ends?", "q2": "What happens after the billing cycle ends?", "label": 0, "category": "antonym"}
+{"q1": "How do I increase API throughput?", "q2": "How do I decrease API throughput?", "label": 0, "category": "antonym"}
+{"q1": "Should I create a workspace role?", "q2": "Should I delete a workspace role?", "label": 0, "category": "antonym"}
+{"q1": "How do I lock a shared document?", "q2": "How do I unlock a shared document?", "label": 0, "category": "antonym"}
+{"q1": "How do I start the background sync job?", "q2": "How do I stop the background sync job?", "label": 0, "category": "antonym"}
+{"q1": "How do I renew my plan automatically?", "q2": "How do I cancel my plan automatically?", "label": 0, "category": "antonym"}
+{"q1": "Is the feature available on the free plan?", "q2": "Is the feature available on the paid plan?", "label": 0, "category": "antonym"}
+{"q1": "Can I reset my password using SMS?", "q2": "Can I not reset my password using SMS?", "label": 0, "category": "negation"}
+{"q1": "How do I export data with attachments?", "q2": "How do I export data without attachments?", "label": 0, "category": "negation"}
+{"q1": "Will my API key stop working after rotation?", "q2": "Will my API key never stop working after rotation?", "label": 0, "category": "negation"}
+{"q1": "Do invoices include VAT automatically?", "q2": "Do invoices not include VAT automatically?", "label": 0, "category": "negation"}
+{"q1": "Are backups deleted when I pause?", "q2": "Are backups not deleted when I pause?", "label": 0, "category": "negation"}
+{"q1": "Can admins view private logs?", "q2": "Can admins never view private logs?", "label": 0, "category": "negation"}
+{"q1": "Should I enable SSO for guests?", "q2": "Should I not enable SSO for guests?", "label": 0, "category": "negation"}
+{"q1": "Does the trial require a credit card?", "q2": "Does the trial don't require a credit card?", "label": 0, "category": "negation"}
+{"q1": "How do I reset my password?", "q2": "How do I export my audit logs?", "label": 0, "category": "unrelated"}
+{"q1": "Where can I download my invoice?", "q2": "How do I enable dark mode?", "label": 0, "category": "unrelated"}
+{"q1": "How do I generate an API key?", "q2": "Do you offer a student discount?", "label": 0, "category": "unrelated"}
+{"q1": "What are your support hours?", "q2": "How do I archive an old project?", "label": 0, "category": "unrelated"}
+{"q1": "How do I connect Slack integration?", "q2": "How do I update my credit card?", "label": 0, "category": "unrelated"}
+{"q1": "How do I transfer ownership?", "q2": "Where is the Python SDK documentation?", "label": 0, "category": "unrelated"}
+{"q1": "How do I report a vulnerability?", "q2": "How do I change the workspace timezone?", "label": 0, "category": "unrelated"}
+{"q1": "How do I whitelist an IP address?", "q2": "Can I pause my subscription?", "label": 0, "category": "unrelated"}
+{"q1": "How do I restore a deleted item?", "q2": "How do I opt out of marketing emails?", "label": 0, "category": "unrelated"}
+{"q1": "How do I contact sales?", "q2": "How do I filter logs by severity?", "label": 0, "category": "unrelated"}
