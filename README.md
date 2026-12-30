@@ -1,5 +1,10 @@
 # Semantic Caching Layer for LLMs
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-22c55e?style=for-the-badge)](https://semantic-caching-layer.onrender.com/dashboard)
+[![API Docs](https://img.shields.io/badge/API_Docs-Swagger-0ea5e9?style=for-the-badge)](https://semantic-caching-layer.onrender.com/docs)
+
+**Live Demo:** [https://semantic-caching-layer.onrender.com/dashboard](https://semantic-caching-layer.onrender.com/dashboard) · **Swagger UI:** [https://semantic-caching-layer.onrender.com/docs](https://semantic-caching-layer.onrender.com/docs) · **Health Check:** [https://semantic-caching-layer.onrender.com/health](https://semantic-caching-layer.onrender.com/health)
+
 **Make AI chatbots respond hundreds of times faster and cut LLM API costs by remembering previous answers—even when users reword their questions.**
 
 Built with **FastAPI**, **FAISS**, **SQLite (WAL) / Upstash fallback**, **Sentence Transformers (`BAAI/bge-small-en-v1.5`)**, and **Gemini 2.5 Flash**, with built-in guardrails that block stale answers when years or live facts change.
