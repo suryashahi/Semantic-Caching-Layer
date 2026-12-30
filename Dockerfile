@@ -17,7 +17,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-# Install CPU-only PyTorch first to keep the image lean and fast on Azure Container Apps.
+# Install CPU-only PyTorch first to keep the image lean and fast to deploy.
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
 
