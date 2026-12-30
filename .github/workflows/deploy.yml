@@ -31,6 +31,19 @@ jobs:
           docker build -t semanticcache.azurecr.io/semantic-cache-api:${{ github.sha }} .
           docker push semanticcache.azurecr.io/semantic-cache-api:${{ github.sha }}
 
+      - name: Configure ACR pull access
+        env:
+          ACR_USERNAME: ${{ secrets.ACR_USERNAME }}
+          ACR_PASSWORD: ${{ secrets.ACR_PASSWORD }}
+        run: |
+          az extension add --name containerapp --upgrade
+          az containerapp registry set \
+            --name semantic-cache-api \
+            --resource-group semantic-cache-rg \
+            --server semanticcache.azurecr.io \
+            --username "$ACR_USERNAME" \
+            --password "$ACR_PASSWORD"
+
       - name: Deploy to Azure Container App
         uses: azure/container-apps-deploy-action@v2
         with:
