@@ -37,6 +37,6 @@ jobs:
           containerAppName: semantic-cache-api
           resourceGroup: semantic-cache-rg
           imageToDeploy: semanticcache.azurecr.io/semantic-cache-api:${{ github.sha }}
-          registryServer: semanticcache.azurecr.io
+          registryUrl: semanticcache.azurecr.io
           registryUsername: ${{ secrets.ACR_USERNAME }}
           registryPassword: ${{ secrets.ACR_PASSWORD }}
