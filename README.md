@@ -9,7 +9,7 @@
 
 Built with **FastAPI**, **FAISS**, **SQLite (WAL) / Upstash fallback**, **Sentence Transformers (`BAAI/bge-small-en-v1.5`)**, and **Gemini 2.5 Flash**, with built-in guardrails that block stale answers when years or live facts change.
 
-![Semantic Caching Layer Live Analytics Dashboard](docs/dashboard.png)
+
 
 ---
 
